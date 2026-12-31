@@ -105,6 +105,11 @@ Full-resolution files and the walkthrough video are also in the
 - **Live app:** [flay-lpd4.vercel.app](https://flay-lpd4.vercel.app/) (sign-in requires an operator account)
 - **Walkthrough video (MP4):** [Google Drive](https://drive.google.com/file/d/12ZMVWtqVQv1NXqtMH5OW2IcEaw5V_Ffc/view)
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a **private repository**. It is available on request for hiring and
